@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portfolio | Python Projects</title>
+    <meta name="description" content="A premium portfolio showcasing Python exercises with interactive simulations and source code.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="bg-canvas"></canvas>
+
+    <div class="container">
+        <header>
+            <h1>PYTHON LAB</h1>
+            <p class="subtitle">Exploring the future of coding, one exercise at a time.</p>
+        </header>
+
+        <section id="profile">
+            <div class="profile-card">
+                <div class="profile-image-container" id="profile-img-btn">
+                    <img id="profile-image" src="https://via.placeholder.com/180/1a1a2e/00f2ff?text=Avatar" alt="Profile Picture">
+                    <div class="profile-image-overlay">CLICK TO CHANGE</div>
+                    <input type="file" id="image-upload" style="display: none;" accept="image/*">
+                </div>
+                <div class="profile-info">
+                    <h2 id="user-name" contenteditable="true" spellcheck="false">Your Name</h2>
+                    <p id="user-grade" contenteditable="true" spellcheck="false">Grade Level</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="exercises">
+            <div class="exercises-grid">
+                <!-- Fibonacci Exercise -->
+                <article class="card">
+                    <div class="card-header">
+                        <span class="tag">Interactivity</span>
+                        <h3>Fibonacci Sequence Generator</h3>
+                    </div>
+                    <div class="card-content">
+                        <div class="fibonacci-tool">
+                            <p>Enter the number of terms you want to generate:</p>
+                            <div class="input-group">
+                                <input type="number" id="fib-input" placeholder="e.g. 5" min="1" max="100">
+                                <button id="gen-btn">RUN</button>
+                            </div>
+                            <div class="result-area" id="fib-output">
+                                Result will appear here...
+                            </div>
+                        </div>
+
+                        <div class="source-code">
+                            <pre><code><span class="keyword">def</span> <span class="func">fibonacci</span>(n):
+    a, b = <span class="comment">0, 1</span>
+    result = []
+    <span class="keyword">for</span> _ <span class="keyword">in</span> <span class="func">range</span>(n):
+        result.append(a)
+        a, b = b, a + b
+    <span class="keyword">return</span> result</code></pre>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Placeholder for Future Excercises -->
+                <article class="card">
+                    <div class="card-header">
+                        <span class="tag">Logic</span>
+                        <h3>Prime Number Checker</h3>
+                    </div>
+                    <div class="card-content">
+                        <p style="color: var(--text-dim); font-style: italic;">Coming soon: Interactive visualization of prime factorization algorithms.</p>
+                        <div class="source-code" style="opacity: 0.5;">
+                            <pre><code><span class="keyword">def</span> <span class="func">is_prime</span>(n):
+    <span class="comment"># Algorithm implementation...</span>
+    <span class="keyword">pass</span></code></pre>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
